@@ -1,0 +1,61 @@
+body {
+  background-color: rgba(255, 0, 0, 0.4);
+  overflow-x: hidden;   
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+.about-box {
+  background-color: rgba(255, 255, 255, 0.6); 
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-box:hover {
+  transform: scale(1.01); 
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.about-box li:hover {
+  color: rgb(0, 110, 0);          
+  cursor: default;                
+  transform: translateX(3px);     
+  transition: 0.2s ease;
+}
+
+
+.product-box {
+  background-color: rgba(238, 255, 0, 0.85); 
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-box:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.product-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 0;
+}
+
+footer h5 {
+  font-weight: 600;
+}
+
+footer p, footer li {
+  font-size: 14px;
+  margin: 0;
+}
